@@ -105,12 +105,10 @@ This is a list of my most recent activity on GitHub.
 11. ⭐ Starred [pedrovieira/Holeberry](https://github.com/pedrovieira/Holeberry)<br>
 12. ⭐ Starred [bysiber/cleardisk](https://github.com/bysiber/cleardisk)<br>
 13. ⭐ Starred [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)<br>
-14. ⭐ Starred [cjpais/Handy](https://github.com/cjpais/Handy)<br>
-15. ⭐ Starred [sadekzinho/czytnik-archiwow-gg](https://github.com/sadekzinho/czytnik-archiwow-gg)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, November 30th, 2026, 5:05:34 AM
+Last Updated: Monday, November 30th, 2026, 8:37:53 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
