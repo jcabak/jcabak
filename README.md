@@ -92,23 +92,24 @@ I'm passionate about making technology accessible, optimizing performance, contr
 This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [ashemag/human-atlas](https://github.com/ashemag/human-atlas)<br>
-2. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
-3. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
-4. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
-5. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
-6. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
-7. ⭐ Starred [silentprovider423/HomeRoll-Desk](https://github.com/silentprovider423/HomeRoll-Desk)<br>
-8. ⭐ Starred [silentprovider423/HomeRoll](https://github.com/silentprovider423/HomeRoll)<br>
-9. ⭐ Starred [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate)<br>
-10. ⭐ Starred [caezium/burrow](https://github.com/caezium/burrow)<br>
-11. ⭐ Starred [pedrovieira/Holeberry](https://github.com/pedrovieira/Holeberry)<br>
-12. ⭐ Starred [bysiber/cleardisk](https://github.com/bysiber/cleardisk)<br>
-13. ⭐ Starred [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)<br>
+1. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
+2. ⭐ Starred [ashemag/human-atlas](https://github.com/ashemag/human-atlas)<br>
+3. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
+4. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
+5. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
+6. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
+7. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
+8. ⭐ Starred [silentprovider423/HomeRoll-Desk](https://github.com/silentprovider423/HomeRoll-Desk)<br>
+9. ⭐ Starred [silentprovider423/HomeRoll](https://github.com/silentprovider423/HomeRoll)<br>
+10. ⭐ Starred [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate)<br>
+11. ⭐ Starred [caezium/burrow](https://github.com/caezium/burrow)<br>
+12. ⭐ Starred [pedrovieira/Holeberry](https://github.com/pedrovieira/Holeberry)<br>
+13. ⭐ Starred [bysiber/cleardisk](https://github.com/bysiber/cleardisk)<br>
+14. ⭐ Starred [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 3rd, 2026, 5:38:07 PM
+Last Updated: Friday, December 4th, 2026, 12:01:09 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
