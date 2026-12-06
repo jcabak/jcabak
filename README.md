@@ -105,11 +105,10 @@ This is a list of my most recent activity on GitHub.
 11. ⭐ Starred [caezium/burrow](https://github.com/caezium/burrow)<br>
 12. ⭐ Starred [pedrovieira/Holeberry](https://github.com/pedrovieira/Holeberry)<br>
 13. ⭐ Starred [bysiber/cleardisk](https://github.com/bysiber/cleardisk)<br>
-14. ⭐ Starred [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, December 5th, 2026, 4:40:51 PM
+Last Updated: Sunday, December 6th, 2026, 4:50:49 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
