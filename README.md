@@ -92,22 +92,22 @@ I'm passionate about making technology accessible, optimizing performance, contr
 This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
-2. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
-3. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
-4. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
-5. ⭐ Starred [ashemag/human-atlas](https://github.com/ashemag/human-atlas)<br>
-6. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
-7. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
-8. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
-9. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
-10. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
-11. ⭐ Starred [silentprovider423/HomeRoll-Desk](https://github.com/silentprovider423/HomeRoll-Desk)<br>
-12. ⭐ Starred [silentprovider423/HomeRoll](https://github.com/silentprovider423/HomeRoll)<br>
+1. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
+2. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
+3. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
+4. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
+5. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
+6. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
+7. ⭐ Starred [ashemag/human-atlas](https://github.com/ashemag/human-atlas)<br>
+8. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
+9. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
+10. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
+11. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
+12. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 9th, 2026, 1:30:39 AM
+Last Updated: Wednesday, December 9th, 2026, 10:54:52 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
