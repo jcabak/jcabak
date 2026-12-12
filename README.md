@@ -92,23 +92,25 @@ I'm passionate about making technology accessible, optimizing performance, contr
 This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
-2. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
-3. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
-4. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
-5. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
-6. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
-7. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
-8. ⭐ Starred [ashemag/human-atlas](https://github.com/ashemag/human-atlas)<br>
-9. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
-10. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
-11. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
-12. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
-13. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
+1. ⭐ Starred [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)<br>
+2. ⭐ Starred [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)<br>
+3. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
+4. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
+5. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
+6. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
+7. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
+8. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
+9. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
+10. ⭐ Starred [ashemag/human-atlas](https://github.com/ashemag/human-atlas)<br>
+11. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
+12. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
+13. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
+14. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
+15. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, December 12th, 2026, 12:57:31 AM
+Last Updated: Saturday, December 12th, 2026, 11:29:39 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
