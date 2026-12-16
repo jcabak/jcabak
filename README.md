@@ -106,12 +106,10 @@ This is a list of my most recent activity on GitHub.
 12. ⭐ Starred [vinzdg/codenotch](https://github.com/vinzdg/codenotch)<br>
 13. ⭐ Starred [huami1314/GestaltX](https://github.com/huami1314/GestaltX)<br>
 14. ⭐ Starred [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br>
-15. ⭐ Starred [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)<br>
-16. ⭐ Starred [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 16th, 2026, 3:18:59 AM
+Last Updated: Wednesday, December 16th, 2026, 6:30:43 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
