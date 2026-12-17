@@ -93,7 +93,7 @@ This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)<br>
-2. ⭐ Starred [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)<br>
+2. ⭐ Starred [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax)<br>
 3. ⭐ Starred [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)<br>
 4. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
 5. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
@@ -109,7 +109,7 @@ This is a list of my most recent activity on GitHub.
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 16th, 2026, 6:30:43 PM
+Last Updated: Thursday, December 17th, 2026, 3:53:43 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
