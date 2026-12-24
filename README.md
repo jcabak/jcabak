@@ -92,25 +92,27 @@ I'm passionate about making technology accessible, optimizing performance, contr
 This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [tsndr/Maskerade](https://github.com/tsndr/Maskerade)<br>
-2. ⭐ Starred [crnc3vic/editorio](https://github.com/crnc3vic/editorio)<br>
-3. ⭐ Starred [phuanh004/homeroost](https://github.com/phuanh004/homeroost)<br>
-4. ⭐ Starred [Niko1221/Strata](https://github.com/Niko1221/Strata)<br>
-5. ⭐ Starred [OWASP/Top-10-for-Personal-Agents](https://github.com/OWASP/Top-10-for-Personal-Agents)<br>
-6. ⭐ Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)<br>
-7. ⭐ Starred [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax)<br>
-8. ⭐ Starred [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)<br>
-9. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
-10. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
-11. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
-12. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
-13. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
-14. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
-15. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
+1. ⭐ Starred [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv)<br>
+2. ⭐ Starred [utkarshbagri/android-tv-remote](https://github.com/utkarshbagri/android-tv-remote)<br>
+3. ⭐ Starred [tsndr/Maskerade](https://github.com/tsndr/Maskerade)<br>
+4. ⭐ Starred [crnc3vic/editorio](https://github.com/crnc3vic/editorio)<br>
+5. ⭐ Starred [phuanh004/homeroost](https://github.com/phuanh004/homeroost)<br>
+6. ⭐ Starred [Niko1221/Strata](https://github.com/Niko1221/Strata)<br>
+7. ⭐ Starred [OWASP/Top-10-for-Personal-Agents](https://github.com/OWASP/Top-10-for-Personal-Agents)<br>
+8. ⭐ Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)<br>
+9. ⭐ Starred [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax)<br>
+10. ⭐ Starred [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)<br>
+11. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
+12. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
+13. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
+14. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
+15. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
+16. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
+17. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 23rd, 2026, 8:58:11 PM
+Last Updated: Thursday, December 24th, 2026, 4:05:32 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
