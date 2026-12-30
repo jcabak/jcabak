@@ -92,28 +92,30 @@ I'm passionate about making technology accessible, optimizing performance, contr
 This is a list of my most recent activity on GitHub.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [exzos28/tizen-os-ambilight](https://github.com/exzos28/tizen-os-ambilight)<br>
-2. ⭐ Starred [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv)<br>
-3. ⭐ Starred [utkarshbagri/android-tv-remote](https://github.com/utkarshbagri/android-tv-remote)<br>
-4. ⭐ Starred [tsndr/Maskerade](https://github.com/tsndr/Maskerade)<br>
-5. ⭐ Starred [crnc3vic/editorio](https://github.com/crnc3vic/editorio)<br>
-6. ⭐ Starred [phuanh004/homeroost](https://github.com/phuanh004/homeroost)<br>
-7. ⭐ Starred [Niko1221/Strata](https://github.com/Niko1221/Strata)<br>
-8. ⭐ Starred [OWASP/Top-10-for-Personal-Agents](https://github.com/OWASP/Top-10-for-Personal-Agents)<br>
-9. ⭐ Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)<br>
-10. ⭐ Starred [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax)<br>
-11. ⭐ Starred [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)<br>
-12. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
-13. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
-14. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
-15. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
-16. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
-17. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
-18. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
+1. ⭐ Starred [arc-menace/two-weeks](https://github.com/arc-menace/two-weeks)<br>
+2. ⭐ Starred [MacMirroring/MacMirroringApp](https://github.com/MacMirroring/MacMirroringApp)<br>
+3. ⭐ Starred [exzos28/tizen-os-ambilight](https://github.com/exzos28/tizen-os-ambilight)<br>
+4. ⭐ Starred [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv)<br>
+5. ⭐ Starred [utkarshbagri/android-tv-remote](https://github.com/utkarshbagri/android-tv-remote)<br>
+6. ⭐ Starred [tsndr/Maskerade](https://github.com/tsndr/Maskerade)<br>
+7. ⭐ Starred [crnc3vic/editorio](https://github.com/crnc3vic/editorio)<br>
+8. ⭐ Starred [phuanh004/homeroost](https://github.com/phuanh004/homeroost)<br>
+9. ⭐ Starred [Niko1221/Strata](https://github.com/Niko1221/Strata)<br>
+10. ⭐ Starred [OWASP/Top-10-for-Personal-Agents](https://github.com/OWASP/Top-10-for-Personal-Agents)<br>
+11. ⭐ Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)<br>
+12. ⭐ Starred [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax)<br>
+13. ⭐ Starred [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)<br>
+14. ⭐ Starred [seastwood/Nokcandu](https://github.com/seastwood/Nokcandu)<br>
+15. ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
+16. ⭐ Starred [justadityaraj/folderglass](https://github.com/justadityaraj/folderglass)<br>
+17. ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid)<br>
+18. ⭐ Starred [open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)<br>
+19. ⭐ Starred [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)<br>
+20. ⭐ Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 29th, 2026, 4:04:24 PM
+Last Updated: Wednesday, December 30th, 2026, 4:07:42 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## Closed Pull Requests
